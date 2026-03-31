@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Petrol Bunk App</title>
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    
+body{
+    background: linear-gradient(to right, #e600ff, #0072ff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+.page{
+    display: none;
+}
+
+
+#p1:checked ~ .page1,
+#p2:checked ~ .page2,
+#p3:checked ~ .page3 {
+    display: block;
+}
+
+
+input[type="radio"] {
+    display: none;
+}
+
+.card{
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.container{
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+input,textarea{
+    border-radius: 10px !important;
+    border: 1px solid #ccc;
+}
+
+.btn{
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+}
+
+
+h2{
+    font-weight: bold;
+    color: #333;
+}
+
+
+.row .card{
+    margin-bottom: 20px;
+}
+</style>
+</head>
+
+<body class="text-center">
+
+
+<input type="radio" id="p1" name="page" checked>
+<input type="radio" id="p2" name="page">
+<input type="radio" id="p3" name="page">
+
+
+<div class="container mt-5 page page1">
+    <div class="card p-4 mx-auto" style="max-width:400px;">
+        <h2> Sign Up</h2>
+
+        <input class="form-control my-2" type="text" placeholder="Enter Name" required="text">
+        <input class="form-control my-2" type="email" placeholder="Enter Email" required>
+        <input class="form-control my-2" type="password" placeholder="Enter password" required>
+        <input class="form-control my-2" type="text" placeholder="Enter Location" required>
+
+        <label for="p2" class="btn btn-success w-100 mt-2">Submit</label>
+    </div>
+</div>
+
+
+<div class="container mt-5 page page2">
+    <h2 class="text-white">Nearby Petrol Bunks</h2>
+
+    <div class="row mt-4">
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h5>HP Petrol Bunk</h5>
+                <p>Chennai</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h5>Indian Oil</h5>
+                <p>Tambaram</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h5>Bharat Petroleum</h5>
+                <p>Velachery</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h5>Shell Petrol Bunk</h5>
+                <p>OMR</p>
+            </div>
+        </div>
+
+    </div>
+
+    <label for="p3" class="btn btn-warning mt-4">Next ➡️</label>
+</div>
+
+
+<div class="container mt-5 page page3">
+    <div class="card p-4 mx-auto" style="max-width:400px;">
+        <h2> Thank You</h2>
+        <p>Visit again!</p>
+
+        <h4>Feedback</h4>
+        <textarea class="form-control my-2" placeholder="Enter your feedback"></textarea>
+
+        <button class="btn btn-success mt-2">Submit</button>
+    </div>
+</div>
+
+</body>
+</html>
